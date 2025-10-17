@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    container_name: backend_server
+    restart: always
+    ports:
+      - "8000:8000"
+    volumes: 
+      - sqlite_data:/usr/src/app/db
+    environment:
+      - NODE_ENV=development
+      - PORT=8000
+
+volumes:
+  sqlite_data:
