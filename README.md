@@ -1,9 +1,9 @@
 # Streamoid Backend 
 ## Tech Stack
 
-- **Node.js** (v20+)  
-- **Express** (v5)  
-- **Sequelize **  
+- **Node.js**
+- **Express** 
+- **Sequelize**  
 - **SQLite**  
 - **Docker**  
 
